@@ -1,14 +1,14 @@
 ## Add Component
 
 Add a component that you want in your page to be visible in:  
-**app > components > [page-name].js**
+**app > components > hello > world.js**
 
     import React, { Component } from "react";
      
-    export default class PageComponent extends Component {
+    export default class HelloWorld extends Component {
       render() {
         return(
-            <div>This is a New Page</div>
+            <div>Hello World</div>
         );
       }
     } 
@@ -35,16 +35,16 @@ header and footer (optional).
     
 ## Add Page routes 
 
-Add the routes to: **src > pages > [page-name].js** in the following format and export them.
+Add the routes to: **src > pages > hello-world.js** in the following format and export them.
 
-    import Page from "../app/components/[page-name]";
+    import HelloWorld from "../app/components/hello-world";
     import DefaultLayout from "../app/components/layout";       //Optional
       
     const routes = [
       {
         path: "/",
         exact: true,
-        component: Page,
+        component: HelloWorld,
         layout: DefaultLayout,        //Optional
       }
     ];  
@@ -59,8 +59,8 @@ Add the page routes to **src > routes.js**
     import { configureRoutes } from "./core/utils/bundler";  
       
     // routes
-    import * as Page from "./pages/page";  
+    import * as HelloWorld from "./pages/hello-world";  
       
     export default configureRoutes([
-      Page,
+      HelloWorld,
     ]);
