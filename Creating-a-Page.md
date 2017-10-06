@@ -14,20 +14,18 @@ Add a component that you want in your page to be visible in:
     } 
 ## Add Layout (Optional)
 
-You can replace the code in **header.js** and **footer.js** with your own
+You can replace the code with your own
 header and footer (optional).
     
     import React, { Component } from "react";
-    import Header from "../header";
-    import Footer from "../footer";
       
     export default class Layout extends Component {
       render() {
         return (
           <div>
-            <Header />
+            <div className="text-center">This is the header</div>
             {this.props.children}
-            <Footer />
+            <div className="text-center">This is the footer</div>
           </div>
         );
       }
