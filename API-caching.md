@@ -1,0 +1,11 @@
+## API Caching
+
+**Wait what?** Why do you need to cache API ? With service worker & cache mechanisms, even opaque response can be cached (no kidding!).
+
+You can add caching to api by following method:
+
+```javascript
+api.fetch("api call link", { swcache: 20 });
+```
+ 
+The `swcache` object will cache the api request with the service worker for mentioned period of seconds
