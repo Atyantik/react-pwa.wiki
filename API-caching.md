@@ -8,4 +8,4 @@ You can add caching to api by following method:
 api.fetch("api call link", { swcache: 20 });
 ```
  
-The `swcache` object will cache the api request with the service worker for mentioned period of seconds
+The `swcache` will cache the api request with the service worker for mentioned period of seconds.
