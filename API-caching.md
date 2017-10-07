@@ -1,4 +1,4 @@
-## API Caching
+## Adding Caching to API requests
 
 **Wait what?** Why do you need to cache API ? With service worker & cache mechanisms, even opaque response can be cached (no kidding!).
 
