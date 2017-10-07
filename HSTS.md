@@ -8,7 +8,7 @@ with it using secure HTTPS connections, and never via the insecure HTTP protocol
 You can read more about HSTS [**here**](https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security)
 
 <dl>
-    <dt>How is it implemented in React-PWA</dt>
+    <dt>How is it implemented in React-PWA?</dt>
     <dd>
         In <code>src > config > config.js</code> it is enabled by default.
         When the domain is <em>https</em> it will work and 
