@@ -1,4 +1,5 @@
 The progressive image rendering works something like this:
+  
 ![Progressive Image Loading](https://www.atyantik.com/wp-content/uploads/2017/10/Progressive-image.gif)
 
 The working demo of the progressive image rendering can be found
