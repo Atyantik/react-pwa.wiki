@@ -19,3 +19,10 @@ import Picture from "../../../core/components/picture/picture";
   imgClassName="w-100"
 />
 ```
+
+|PropName|Type|Description|
+|--------------|:-------:|------------|
+| pictureClassName | `string` | This will add class to the Picture component |
+| imgClassName | `string` | This will add class to the `<img />` tag.|
+| alt | `string` | It will add alt text to the `<img />` tag. |
+| image | `object` | It takes the image object and adjusts the image from the srcSet generated.|
