@@ -4,6 +4,7 @@
 * [Progressive Image Rendering](https://github.com/Atyantik/react-pwa/wiki/Progressive-Image-Rendering)
 ### Caching
 * [Page Caching](https://github.com/Atyantik/react-pwa/wiki/Using-Page-Cache)
+* [API Caching](https://github.com/Atyantik/react-pwa/wiki/API-caching)
 ### SEO
 * [Adding SEO to your page](https://github.com/Atyantik/react-pwa/wiki/SEO) 
 * [SEO for Dynamic URL](https://github.com/Atyantik/react-pwa/wiki/SEO-for-Dynamic-URL)
