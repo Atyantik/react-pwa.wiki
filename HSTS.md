@@ -21,7 +21,7 @@ You can read more about HSTS [**here**](https://en.wikipedia.org/wiki/HTTP_Stric
 ...
 hsts: {
     enabled: true,
-    // mageAge: Must be at least 18 weeks to be approved by Google, but we are setting it to 1 year
+    // maxAge: Must be at least 18 weeks to be approved by Google, but we are setting it to 1 year
     maxAge: 31536000,
     // Must be enabled to be approved by Google
     includeSubDomains: true,
