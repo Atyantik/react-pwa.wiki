@@ -2,28 +2,30 @@
 
 You can Preload the Data from routes in following way:
 
-      const routes = [
-      {
-        path: "/blog",
-        exact: true,
-        layout: DefaultLayout,
-        component: BlogListing,
-        preLoadData: async ({ api }) => {
-          return api.fetch("https://www.atyantik.com/wp-json/wp/v2/posts", { swcache: 20000 });
-        },
-      },
-      {
-        path: "/blog/:id",
-        layout: DefaultLayout,
-        component: BlogPost,
-        preLoadData: async ({match, api}) => {
-          const { params } = match;
-          return api.fetch(`https://www.atyantik.com/wp-json/wp/v2/posts/${params.id}`, { swcache: 20000 });
-        },
-      }
-    ];
-    
-    export default routes;
+```javascript
+const routes = [
+  {
+    path: "/blog",
+    exact: true,
+    layout: DefaultLayout,
+    component: BlogListing,
+    preLoadData: async ({ api }) => {
+      return api.fetch("https://www.atyantik.com/wp-json/wp/v2/posts", { swcache: 20000 });
+    },
+  },
+  {
+    path: "/blog/:id",
+    layout: DefaultLayout,
+    component: BlogPost,
+    preLoadData: async ({match, api}) => {
+      const { params } = match;
+      return api.fetch(`https://www.atyantik.com/wp-json/wp/v2/posts/${params.id}`, { swcache: 20000 });
+    },
+  }
+];
+```
+
+export default routes;
 
 ![PreLoadedData](https://www.atyantik.com/wp-content/uploads/2017/10/PreLoaded-Data.png)    
   
