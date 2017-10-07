@@ -30,8 +30,7 @@ export default routes;
 ![PreLoadedData](https://www.atyantik.com/wp-content/uploads/2017/10/PreLoaded-Data.png)    
   
 in the above image you can see that the data from the api request has been provided to the *component* as **preLoadedData**. You can then use it in your component using:
-
-    this.props.preLoadedData
+ `this.props.preLoadedData`
 
 
 ## Why PreLoadedData is required ?
