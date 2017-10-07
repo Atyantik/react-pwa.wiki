@@ -10,4 +10,4 @@ api.fetch("api call link", { swcache: 20 });
  
 The `swcache` will cache the api request with the service worker for mentioned period of seconds.
 
-An example of the same has been mentioned [here](https://github.com/Atyantik/react-pwa/wiki/SEO-for-Dynamic-URL#using-preloaded-data)
+An example of the same has been mentioned [here](https://github.com/Atyantik/react-pwa/wiki/SEO-for-Dynamic-URL#using-preloaded-data).
