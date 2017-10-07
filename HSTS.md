@@ -13,7 +13,7 @@ You can read more about HSTS [**here**](https://en.wikipedia.org/wiki/HTTP_Stric
         In <code>src > config > config.js</code> it is enabled by default.
         When the domain is <em>https</em> it will work and 
         wont work when domain is on <em>http</em>. If the developer wants to 
-        disable it just use <code>enable: false</code> in the following code. 
+        disable it just use <code>enabled: false</code> in the following code. 
     </dd>
 </dl>
 
