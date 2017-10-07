@@ -4,3 +4,4 @@
 ### SEO
 * [Adding SEO to your page](https://github.com/Atyantik/react-pwa/wiki/SEO) 
 * [SEO for Dynamic URL](https://github.com/Atyantik/react-pwa/wiki/SEO-for-Dynamic-URL)
+* [Progressive Image Rendering](https://github.com/Atyantik/react-pwa/wiki/Progressive-Image-Rendering)
